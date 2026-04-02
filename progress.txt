@@ -1,0 +1,12 @@
+DONE (2026-04-01)
+- Built Retro Arcade Dashboard landing page with synthwave UI.
+- Implemented Snake, Breakout, and Reaction Timer in plain HTML/CSS/vanilla JS.
+- Added shared localStorage-based best score handling across all games.
+- Added README run instructions and game controls.
+- Verified JavaScript syntax and local static server responses for all pages.
+
+IN PROGRESS
+- Creating the requested git commit.
+
+NEXT
+1. Commit with requested message.

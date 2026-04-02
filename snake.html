@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake | Retro Arcade Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="snake">
+  <div class="page-shell game-page-shell">
+    <header class="subpage-header">
+      <a class="back-link" href="index.html">← Back to Menu</a>
+      <div>
+        <p class="eyebrow">ARCADE MODE</p>
+        <h1>Snake</h1>
+      </div>
+    </header>
+
+    <main class="game-layout">
+      <section class="game-panel canvas-panel">
+        <canvas id="snake-canvas" width="420" height="420" aria-label="Snake game board"></canvas>
+      </section>
+
+      <aside class="game-panel hud-panel">
+        <div class="score-stack">
+          <div class="score-card">
+            <span class="score-label">Current</span>
+            <strong id="snake-score">0</strong>
+          </div>
+          <div class="score-card">
+            <span class="score-label">Best</span>
+            <strong id="snake-best">0</strong>
+          </div>
+        </div>
+        <p id="snake-status" class="status-text">Press spacebar to start. Use arrow keys to move.</p>
+        <button id="snake-restart" class="neon-button" type="button">Restart Run</button>
+        <ul class="instruction-list">
+          <li>Eat food to grow.</li>
+          <li>Walls and self-collisions end the run.</li>
+          <li>Arrow keys lock in your path.</li>
+        </ul>
+      </aside>
+    </main>
+  </div>
+
+  <script src="js/shared.js"></script>
+  <script src="js/snake.js"></script>
+</body>
+</html>

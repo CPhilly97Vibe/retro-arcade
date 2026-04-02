@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retro Arcade Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div class="page-shell">
+    <header class="hero-panel">
+      <p class="eyebrow">LOCAL MULTI-GAME HUB</p>
+      <h1>Retro Arcade Dashboard</h1>
+      <p class="hero-copy">Three polished mini-games, one synthwave cabinet. Pick a game, chase your best score, and keep the neon glowing.</p>
+    </header>
+
+    <main>
+      <section class="card-grid game-grid">
+        <a class="game-card" href="snake.html" data-best-key="snake">
+          <div class="game-icon" aria-hidden="true">🐍</div>
+          <h2>Snake</h2>
+          <p>Grid-based arcade classic. Start with spacebar, survive the walls, and keep growing.</p>
+          <div class="card-score">Best Score: <span data-best-score="snake">0</span></div>
+        </a>
+
+        <a class="game-card" href="breakout.html" data-best-key="breakout">
+          <div class="game-icon" aria-hidden="true">🧱</div>
+          <h2>Breakout</h2>
+          <p>Crack through four rows of neon bricks. Protect your lives and ramp up the speed.</p>
+          <div class="card-score">Best Score: <span data-best-score="breakout">0</span></div>
+        </a>
+
+        <a class="game-card" href="reaction.html" data-best-key="reaction">
+          <div class="game-icon" aria-hidden="true">⚡</div>
+          <h2>Reaction Timer</h2>
+          <p>Wait for green, click fast, and beat your lowest response time.</p>
+          <div class="card-score">Best Time: <span data-best-score="reaction">--</span></div>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/shared.js"></script>
+</body>
+</html>
